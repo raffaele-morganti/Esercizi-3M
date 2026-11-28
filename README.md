@@ -32,3 +32,5 @@ Con `nome_sorgente.c` e `nome_eseguibile` che devono essere sostituiti in base a
 - 12/11 esercizio: [fattoriale](esercizi/fattoriale.c)
 - 13/11 [vettore o array](vettori/voti.c)
 - 18/11 e 19/11 [array e funzioni](vettori/funzioni.c)
+- 26/11 [stringhe](vettori/stringa.c)
+- 27/11 esercizio: [conteggio parole](esercizi/parole_stringa.c)
