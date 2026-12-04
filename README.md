@@ -34,3 +34,5 @@ Con `nome_sorgente.c` e `nome_eseguibile` che devono essere sostituiti in base a
 - 18/11 e 19/11 [array e funzioni](vettori/funzioni.c)
 - 26/11 [stringhe](vettori/stringa.c)
 - 27/11 esercizio: [conteggio parole](esercizi/parole_stringa.c)
+- 03/12 esercizio: [minimo e massimo](esercizi/minmax_array.c)
+- 04/12 esercizio: [inversione stringa](esercizi/inverti_stringa.c)
